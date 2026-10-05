@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qspt"
+version = "0.1.0"
+description = "Q-SPT: Learnable Query-Based Compression for Low-Frame-Rate Speech Tokenization (inference code)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.1",
+    "torchaudio>=2.1,<2.9",
+    "safetensors>=0.4",
+    "huggingface_hub>=0.20",
+    "funasr>=1.1",
+]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2610.01492"
+Code = "https://github.com/KU-AGI/Q-SPT"
+Weights = "https://huggingface.co/KU-AGI/Q-SPT"
+
+[tool.setuptools.packages.find]
+include = ["qspt*"]
