@@ -4,6 +4,7 @@
 
 <a href="https://arxiv.org/abs/2610.01492"><img src="https://img.shields.io/badge/arXiv-2610.01492-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a>
 <a href="https://huggingface.co/KU-AGI/Q-SPT"><img src="https://img.shields.io/badge/HF-Q--SPT-FFD21E?logo=huggingface&logoColor=white" alt="Hugging Face"></a>
+<a href="https://ku-agi.github.io/Q-SPT/"><img src="https://img.shields.io/badge/Demo-Audio_Samples-2449E8?logo=githubpages&logoColor=white" alt="Demo"></a>
 
 </div>
 
